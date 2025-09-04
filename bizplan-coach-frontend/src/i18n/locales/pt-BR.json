@@ -1,0 +1,463 @@
+{
+  "navigation": {
+    "brandName": "BizPlan Coach",
+    "signIn": "Entrar",
+    "getStarted": "Começar",
+    "tagline": "Consultoria Empresarial com IA",
+    "support": "Suporte 24/7",
+    "features": "Recursos",
+    "why": "Por que Escolher",
+    "testimonials": "Depoimentos",
+    "pricing": "Preços"
+  },
+  "hero": {
+    "badge": "Consultoria Empresarial com IA",
+    "title": "Lance Seu Negócio com Orientação Especializada de IA",
+    "description": "Nosso consultor empresarial de IA ajuda você a construir um plano de negócios completo e oferece suporte via WhatsApp. Receba orientação personalizada a cada passo do caminho.",
+    "ctaGetStarted": "Começar",
+    "ctaSignIn": "Entrar",
+    "imageAlt": "Painel de Consultoria Empresarial com IA"
+  },
+  "features": {
+    "title": "Tudo o Que Você Precisa Para Ter Sucesso",
+    "description": "Nossa plataforma abrangente fornece todas as ferramentas e orientações necessárias para lançar e fazer crescer seu negócio.",
+    "businessPlan": {
+      "title": "Construtor de Plano de Negócios",
+      "description": "Crie um plano de negócios abrangente com orientação de IA, cobrindo todos os aspectos essenciais desde a ideia até a execução."
+    },
+    "whatsappSupport": {
+      "title": "Suporte via WhatsApp",
+      "description": "Tenha acesso 24/7 ao seu consultor empresarial de IA pessoal diretamente através do WhatsApp."
+    },
+    "financeMarketing": {
+      "title": "Ajuda com Finanças e Marketing",
+      "description": "Receba orientação especializada em planejamento financeiro, análise de mercado e estratégias de crescimento."
+    }
+  },
+  "testimonials": {
+    "title": "O Que Nossos Usuários Dizem",
+    "subtitle": "Histórias reais de sucesso de empreendedores que lançaram com nossa orientação de IA"
+  },
+  "footer": {
+    "secure": "Seguro e Privado",
+    "copyright": "© 2024 BizPlan Coach",
+    "tagline": "Consultoria Empresarial com IA",
+    "description": "Transforme suas ideias de negócio em realidade com nossa plataforma de consultoria com IA. Obtenha planos de negócios personalizados e orientação especializada 24/7 via WhatsApp.",
+    "product": {
+      "title": "Produto",
+      "features": "Recursos",
+      "pricing": "Preços",
+      "demo": "Demonstração",
+      "guarantee": "Garantia"
+    },
+    "company": {
+      "title": "Empresa",
+      "about": "Sobre Nós",
+      "contact": "Contato",
+      "careers": "Carreiras",
+      "press": "Imprensa"
+    },
+    "support": {
+      "title": "Suporte",
+      "help": "Central de Ajuda",
+      "docs": "Documentação",
+      "community": "Comunidade",
+      "status": "Status"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Política de Privacidade",
+      "terms": "Termos de Serviço",
+      "cookies": "Política de Cookies",
+      "gdpr": "LGPD"
+    },
+    "trust": {
+      "security": "Segurança Bancária",
+      "payment": "Pagamentos Seguros",
+      "guarantee": "Garantia de 7 Dias",
+      "support": "Suporte 24/7"
+    },
+    "stats": {
+      "plans": "Planos de Negócios Criados",
+      "satisfaction": "Satisfação do Cliente",
+      "support": "Suporte Disponível",
+      "states": "Estados Brasileiros"
+    },
+    "newsletter": {
+      "title": "Fique Atualizado",
+      "description": "Receba as últimas dicas e insights de negócios em sua caixa de entrada.",
+      "placeholder": "Digite seu email"
+    },
+    "rights": "Todos os direitos reservados.",
+    "madeIn": "Feito no Brasil",
+    "cta": "Começar Agora"
+  },
+  "login": {
+    "welcomeBack": "Bem-vindo de Volta",
+    "description": "Entre com seu número de telefone para acessar seu consultor empresarial de IA",
+    "enterPhone": "Digite Seu Número de Telefone",
+    "verifyNumber": "Verifique Seu Número",
+    "phoneDescription": "Enviaremos um código de verificação via WhatsApp",
+    "codeDescription": "Digite o código enviado para {{phoneNumber}}",
+    "phoneNumber": "Número de Telefone",
+    "phonePlaceholder": "+55 (11) 99999-9999",
+    "sendCode": "Enviar Código de Verificação",
+    "sending": "Enviando...",
+    "verificationCode": "Código de Verificação",
+    "codePlaceholder": "123456",
+    "demoNote": "Para fins de demonstração, digite qualquer código de 4+ dígitos ou \"123456\"",
+    "verifying": "Verificando...",
+    "verifySignIn": "Verificar e Entrar",
+    "changePhone": "Alterar Número de Telefone",
+    "securityNote": "Seu número de telefone está seguro e é usado apenas para verificação",
+    "backToHome": "Voltar ao Início",
+    "codeSent": "Código de verificação enviado!",
+    "codeSentDescription": "Enviamos uma mensagem no WhatsApp para {{phoneNumber}} com seu código de verificação.",
+    "welcome": "Bem-vindo!",
+    "loginSuccess": "Você foi logado com sucesso.",
+    "invalidCode": "Código inválido",
+    "invalidCodeDescription": "Por favor, verifique seu código e tente novamente.",
+    "tagline": "Consultoria Empresarial com IA",
+    "welcomeTitle": "Bem-vindo ao Seu Sucesso Empresarial",
+    "welcomeDescription": "Junte-se a milhares de empreendedores que transformaram suas ideias em negócios de sucesso com nossa plataforma com IA.",
+    "benefits": {
+      "instant": "Acesso Instantâneo",
+      "instantDesc": "Comece imediatamente com seu plano de negócios",
+      "community": "Comunidade de Especialistas",
+      "communityDesc": "Junte-se a milhares de empreendedores de sucesso",
+      "growth": "Resultados Comprovados",
+      "growthDesc": "96% dos usuários veem crescimento empresarial em 30 dias",
+      "support": "Suporte 24/7",
+      "supportDesc": "Obtenha ajuda a qualquer momento via WhatsApp"
+    },
+    "trust": {
+      "security": "Segurança Bancária",
+      "guarantee": "Garantia de 7 Dias"
+    }
+  },
+  "checkout": {
+    "title": "Escolha Seu Plano de Crescimento Empresarial",
+    "description": "Comece com nosso plano gratuito ou desbloqueie todo o poder da consultoria empresarial de IA via WhatsApp",
+    "mostPopular": "Mais Popular",
+    "free": {
+      "name": "Plano Gratuito",
+      "price": "R$ 0",
+      "description": "Perfeito para explorar ideias de negócios",
+      "features": [
+        "Modelo básico de plano de negócios",
+        "Suporte apenas por email",
+        "Sem acesso ao WhatsApp"
+      ],
+      "limitations": ["Sem consultor de IA via WhatsApp"],
+      "buttonText": "Começar Grátis"
+    },
+    "pro": {
+      "name": "Plano Pro",
+      "price": "R$ 100",
+      "period": "/mês",
+      "description": "Acesso completo ao consultor empresarial de IA",
+      "features": [
+        "Construtor completo de plano de negócios",
+        "Consultor de IA ilimitado via WhatsApp",
+        "Análise e pesquisa de mercado",
+        "Ferramentas de planejamento financeiro",
+        "Orientação de estratégia de marketing",
+        "Suporte prioritário",
+        "Painel de acompanhamento de progresso"
+      ],
+      "buttonText": "Iniciar Plano Pro"
+    },
+    "showcase": {
+      "title": "O Que Você Ganha com o Plano Pro",
+      "whatsapp": {
+        "title": "Consultor de IA via WhatsApp",
+        "description": "Acesso 24/7 ao seu consultor empresarial de IA pessoal via WhatsApp"
+      },
+      "analytics": {
+        "title": "Análises Empresariais",
+        "description": "Análise abrangente de mercado e ferramentas de planejamento financeiro"
+      },
+      "growth": {
+        "title": "Estratégia de Crescimento",
+        "description": "Estratégias personalizadas de marketing e expansão para seu negócio"
+      }
+    },
+    "backToHome": "← Voltar ao Início",
+    "phoneNumber": "Número de Telefone"
+  },
+  "success": {
+    "title": "Bem-vindo ao Plano Pro! 🎉",
+    "description": "Seu pagamento foi bem-sucedido. Agora você tem acesso completo ao seu consultor empresarial de IA via WhatsApp.",
+    "whatsNext": "O Que Vem a Seguir?",
+    "steps": [
+      "Comece a conversar com seu consultor de IA no WhatsApp",
+      "Complete seu plano de negócios passo a passo",
+      "Receba suporte contínuo conforme seu negócio cresce"
+    ],
+    "startWhatsApp": "Iniciar Chat no WhatsApp",
+    "goToDashboard": "Ir para o Painel",
+    "needHelp": "Precisa de ajuda para começar?",
+    "contactUs": "Entre em contato conosco em support@bizplan-coach.com"
+  },
+  "dashboard": {
+    "welcomeBack": "Bem-vindo de volta, {{name}}! 👋",
+    "plan": "Plano {{plan}}",
+    "openWhatsApp": "Abrir Chat do WhatsApp",
+    "businessPlan": {
+      "title": "Progresso do Seu Plano de Negócios",
+      "description": "Complete seu plano de negócios passo a passo com orientação de IA",
+      "overallProgress": "Progresso Geral",
+      "steps": {
+        "idea": "Ideia de Negócio",
+        "market": "Pesquisa de Mercado",
+        "finance": "Planejamento Financeiro",
+        "marketing": "Estratégia de Marketing",
+        "hr": "Recursos Humanos",
+        "legal": "Estrutura Legal"
+      },
+      "nextStep": "Próximo Passo",
+      "continueWork": "Continue trabalhando em {{step}} para avançar com seu plano de negócios.",
+      "getHelp": "Obter Ajuda",
+      "completed": "Concluído",
+      "inProgress": "Em progresso - continue no WhatsApp"
+    },
+    "recentMessages": {
+      "title": "Mensagens Recentes do WhatsApp",
+      "description": "Últimas conversas com seu consultor de IA",
+      "viewAll": "Ver Conversa Completa",
+      "continueChat": "Olá! Gostaria de continuar trabalhando no meu plano de negócios."
+    },
+    "quickActions": {
+      "title": "Ações Rápidas",
+      "newPlan": "Iniciar Novo Plano de Negócios",
+      "exportPlan": "Exportar Plano Atual",
+      "scheduleCall": "Agendar Chamada de Consultoria"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "description": "Ops! Página não encontrada",
+    "returnHome": "Voltar ao Início"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "confirm": "Confirmar"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Consultoria Empresarial com IA",
+      "title": "Seu plano de negócios personalizado + um consultor empresarial 24h com IA",
+      "description": "Crie, revise e evolua seu plano com apoio especializado em marketing, finanças, contabilidade, direito tributário e trabalhista — tudo no WhatsApp, quando você precisar.",
+      "ctaPrimary": "Começar agora",
+      "ctaSecondary": "Ver como funciona",
+      "microcopy": "Leva menos de 2 minutos.",
+      "valuePills": {
+        "customized": "Plano sob medida (nada de template engessado)",
+        "consulting": "Consultoria 24/7 no WhatsApp",
+        "history": "Histórico preservado (continuidade real)",
+        "revisions": "Revisões ilimitadas durante a assinatura"
+      },
+      "disclaimer": "O Bizplan I.A oferece orientação educacional. Não substitui consultoria jurídica/contábil formal."
+    },
+    "comoFunciona": {
+      "title": "Três etapas simples para tirar sua ideia do papel",
+      "steps": {
+        "step1": {
+          "title": "Conte sobre o seu negócio",
+          "subtitle": "O Bizplan I.A faz as perguntas certas.",
+          "description": "Explique sua ideia, objetivo, público, investimento disponível e outros pontos essenciais. Tudo pelo WhatsApp, em linguagem simples.",
+          "benefit": "Benefício: já começamos com uma visão clara para criar um plano personalizado."
+        },
+        "step2": {
+          "title": "Receba seu plano de negócios sob medida",
+          "subtitle": "Nada de modelos genéricos.",
+          "description": "Você recebe um documento estruturado com análise de mercado, projeções financeiras, estratégias de marketing e mais. Pode pedir ajustes ilimitados.",
+          "benefit": "Benefício: plano pronto para apresentar a sócios, investidores, captar financiamento ou usar como guia estratégico."
+        },
+        "step3": {
+          "title": "Conte com consultoria 24/7",
+          "subtitle": "Seu consultor sempre disponível.",
+          "description": "Após a entrega do plano, você mantém acesso contínuo ao Bizplan I.A para tirar dúvidas, revisar estratégias, receber insights e adaptar o negócio conforme evolui.",
+          "benefit": "Benefício: acompanhamento profissional que cresce junto com você e te acompanha ao longo da sua jornada empreendedora."
+        }
+      },
+      "cta": "Começar agora",
+      "microcopy": "Leva menos de 2 minutos.",
+      "extraMicrocopy": "Sem burocracia, sem formulários chatos. Tudo via WhatsApp, no seu ritmo."
+    },
+    "porQue": {
+      "title": "Muito mais que um plano de negócios. Uma consultoria completa, 24 horas por dia.",
+      "benefits": {
+        "customized": "Plano 100% personalizado — Nada de templates prontos: cada plano é criado com base no seu segmento, localização, público e recursos.",
+        "aiConsulting": "Consultoria de negócios 24/7 via IA — Especialista em marketing, finanças, contabilidade e direito empresarial disponível a qualquer hora.",
+        "whatsapp": "Interação pelo WhatsApp — Simples, prática e sem necessidade de baixar aplicativos adicionais.",
+        "unlimited": "Ajustes ilimitados — Pode revisar e refinar seu plano quantas vezes precisar.",
+        "strategic": "Visão estratégica completa — Inclui análise de mercado, projeção financeira, estratégias de vendas e marketing.",
+        "growth": "Crescimento contínuo — Consultoria ativa para acompanhar as mudanças do mercado e do seu negócio."
+      },
+      "cta": {
+        "title": "Pronto para transformar sua ideia em um negócio de sucesso?",
+        "subtitle": "Comece agora e tenha seu consultor de negócios pessoal na palma da mão.",
+        "button": "Começar agora"
+      }
+    },
+    "depoimentos": {
+      "title": "Confiança para investir no seu sonho.",
+      "testimonials": [
+        {
+          "text": "Nunca imaginei que teria um plano de negócios tão completo e personalizado em tão pouco tempo. A Bizplan I.A foi decisiva para eu começar meu restaurante.",
+          "author": "João S., Belo Horizonte"
+        },
+        {
+          "text": "Ter um consultor disponível 24 horas mudou minha forma de tomar decisões no negócio.",
+          "author": "Carla M., São Paulo"
+        },
+        {
+          "text": "A orientação passo a passo e o suporte em tempo real me ajudaram a lançar minha loja online mais rápido do que eu jamais imaginei. Os insights da IA sobre tendências de mercado foram revolucionários.",
+          "author": "Mariana O., Florianópolis"
+        }
+      ],
+      "stats": {
+        "plans": "+2000 planos de negócios criados",
+        "support": "Atendimento 24/7",
+        "response": "Respostas em segundos no WhatsApp",
+        "cost": "Custo até 90% menor que consultorias tradicionais"
+      },
+      "trustSeals": {
+        "dataProtection": "Proteção de Dados (LGPD compliant)",
+        "securePayment": "Pagamento Seguro (Stripe/PayPal/Mercado Pago)",
+        "satisfaction": "Satisfação Garantida"
+      },
+      "cta": {
+        "title": "Comece hoje mesmo com total segurança.",
+        "subtitle": "Seu negócio merece um planejamento de verdade."
+      }
+    },
+    "demo": {
+      "title": "Veja como é fácil ter seu plano de negócios profissional e um consultor disponível 24h.",
+      "timeline": {
+        "step1": {
+          "title": "Questionário Inteligente",
+          "description": "Você responde a um questionário prático e objetivo… (print do chatbot)."
+        },
+        "step2": {
+          "title": "Plano de Negócio Personalizado",
+          "description": "Em poucos minutos, nossa IA prepara um plano… (preview)."
+        },
+        "step3": {
+          "title": "Consultoria Contínua 24h",
+          "description": "Sempre que tiver dúvidas, é só chamar no WhatsApp… (simulação)."
+        }
+      },
+      "video": {
+        "title": "Demonstração do Bizplan I.A",
+        "description": "Veja como funciona em menos de 1 minuto"
+      },
+      "cta": {
+        "button": "Quero meu plano agora",
+        "description": "Em menos de 10 minutos você já estará no caminho certo para abrir seu negócio com segurança."
+      }
+    },
+    "precos": {
+      "title": "Todo o suporte que seu negócio precisa, pelo preço de um almoço por semana.",
+      "comparison": {
+        "traditional": "Consultoria empresarial tradicional",
+        "bizplan": "Bizplan I.A"
+      },
+      "plans": {
+        "monthly": {
+          "name": "Mensal",
+          "price": "R$ 100",
+          "period": "/mês",
+          "description": "Sem contrato, cancele quando quiser."
+        },
+        "yearly": {
+          "name": "Anual",
+          "price": "R$ 899",
+          "period": "à vista",
+          "description": "Economize R$ 301 (equivale a 3 meses grátis).",
+          "popular": "Mais econômico"
+        }
+      },
+      "note": "Observação: Pagamento recorrente (assinatura) que não ocupa o limite do cartão.",
+      "trustSeals": {
+        "guarantee": "Garantia de 7 dias",
+        "noCommitment": "Sem fidelidade",
+        "securePayment": "Pagamento seguro"
+      },
+      "valueReinforcement": "Você terá um consultor inteligente especializado e um plano de negócios profissional sempre à mão, pronto para responder suas dúvidas, atualizar seu planejamento e indicar os próximos passos para seu crescimento.",
+      "cta": {
+        "button": "Começar agora",
+        "subtitle": "Planos a partir de R$ 100/mês."
+      }
+    },
+    "depoimentos2": {
+      "title": "Milhares de decisões certas começam com um bom plano.",
+      "subtitle": "Veja como o Bizplan I.A está ajudando empreendedores a transformar ideias em negócios lucrativos.",
+      "testimonials": [
+        {
+          "text": "Eu sempre quis abrir meu delivery de comida, mas tinha medo de errar. O Bizplan I.A me mostrou um plano claro e realista, e hoje já estou vendendo todos os dias.",
+          "author": "Fernanda S., Salvador – BA"
+        },
+        {
+          "text": "Sou mecânico e queria montar minha própria oficina. Com o Bizplan I.A, entendi todos os custos e como atrair clientes. O plano ficou pronto em minutos!",
+          "author": "João L., Belo Horizonte – MG"
+        },
+        {
+          "text": "A consultoria 24 horas é incrível. Qualquer dúvida que surge, eu mando no WhatsApp e já recebo orientação prática. É como ter um sócio experiente me guiando.",
+          "author": "Ricardo M., Curitiba – PR"
+        }
+      ],
+      "authority": {
+        "satisfaction": "Satisfação garantida",
+        "dataProtected": "Dados protegidos",
+        "securePayment": "Pagamento seguro"
+      },
+      "stats": {
+        "plans": "+2000 planos gerados",
+        "states": "Usuários em +15 estados brasileiros",
+        "satisfaction": "96% de satisfação (pesquisa interna)"
+      },
+      "cta": {
+        "button": "Quero meu plano agora",
+        "subtitle": "Comece por R$ 100/mês. Cancele quando quiser."
+      }
+    },
+    "garantia": {
+      "title": "Você corre zero risco.",
+      "subtitle": "Teste o Bizplan I.A por 7 dias. Se não achar que ele vale o investimento, devolvemos seu dinheiro. Sem perguntas, sem burocracia.",
+      "description": "No Bizplan I.A, acreditamos que confiança se constrói com resultados. Por isso, você tem 7 dias para experimentar sem compromisso:",
+      "features": [
+        "Use o consultor empresarial 24 horas.",
+        "Gere seu plano de negócios personalizado.",
+        "Tire dúvidas sobre marketing, finanças, tributário e muito mais."
+      ],
+      "refund": "Se não achar que vale o que pagou, basta pedir reembolso. Você não perde nada.",
+      "visualElements": {
+        "guarantee": "Garantia de Satisfação ou Seu Dinheiro de Volta",
+        "cancellation": "Cancelamento imediato",
+        "payment": "Pagamento 100% seguro"
+      },
+      "cta": {
+        "button": "Quero testar agora sem risco"
+      }
+    },
+    "fechamento": {
+      "title": "O seu negócio merece começar do jeito certo.",
+      "subtitle": "Não comece às cegas. Tenha um plano sólido e um consultor empresarial sempre à disposição para guiar suas decisões.",
+      "persuasive": "Todo grande negócio começou com um bom plano. O Bizplan I.A vai colocar um consultor especializado 24h por dia no seu celular e entregar um plano de negócios personalizado para o seu projeto — sem enrolação, sem custo de consultoria tradicional, com um preço que cabe no bolso.",
+      "highlight": "Você já sabe o que precisa fazer.",
+      "decision": "A próxima decisão é sua: continuar tentando sozinho ou contar com um especialista para acelerar o sucesso.",
+      "cta": {
+        "button": "Começar agora",
+        "subtitle": "\"Assine hoje e comece a construir o futuro do seu negócio.\""
+      }
+    }
+  }
+} 

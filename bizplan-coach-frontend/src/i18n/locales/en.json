@@ -1,0 +1,463 @@
+{
+  "navigation": {
+    "brandName": "BizPlan Coach",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "tagline": "AI Business Consulting",
+    "support": "24/7 Support",
+    "features": "Features",
+    "why": "Why Choose Us",
+    "testimonials": "Testimonials",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "badge": "AI-Powered Business Consulting",
+    "title": "Launch Your Business with Expert AI Guidance",
+    "description": "Our AI business consultant helps you build a complete business plan and supports you on WhatsApp. Get personalized guidance every step of the way.",
+    "ctaGetStarted": "Get Started",
+    "ctaSignIn": "Sign In",
+    "imageAlt": "AI Business Consulting Dashboard"
+  },
+  "features": {
+    "title": "Everything You Need to Succeed",
+    "description": "Our comprehensive platform provides all the tools and guidance needed to launch and grow your business.",
+    "businessPlan": {
+      "title": "Business Plan Builder",
+      "description": "Create a comprehensive business plan with AI guidance, covering all essential aspects from idea to execution."
+    },
+    "whatsappSupport": {
+      "title": "WhatsApp Support",
+      "description": "Get 24/7 access to your personal AI business consultant directly through WhatsApp messaging."
+    },
+    "financeMarketing": {
+      "title": "Finance & Marketing Help",
+      "description": "Receive expert guidance on financial planning, market analysis, and growth strategies."
+    }
+  },
+  "testimonials": {
+    "title": "What Our Users Say",
+    "subtitle": "Real success stories from entrepreneurs who launched with our AI guidance"
+  },
+  "footer": {
+    "secure": "Secure & Private",
+    "copyright": "© 2024 BizPlan Coach",
+    "tagline": "AI-Powered Business Consulting",
+    "description": "Transform your business ideas into reality with our AI-powered consulting platform. Get personalized business plans and 24/7 expert guidance via WhatsApp.",
+    "product": {
+      "title": "Product",
+      "features": "Features",
+      "pricing": "Pricing",
+      "demo": "Demo",
+      "guarantee": "Guarantee"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About Us",
+      "contact": "Contact",
+      "careers": "Careers",
+      "press": "Press"
+    },
+    "support": {
+      "title": "Support",
+      "help": "Help Center",
+      "docs": "Documentation",
+      "community": "Community",
+      "status": "Status"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy",
+      "gdpr": "GDPR"
+    },
+    "trust": {
+      "security": "Bank-Level Security",
+      "payment": "Secure Payments",
+      "guarantee": "7-Day Guarantee",
+      "support": "24/7 Support"
+    },
+    "stats": {
+      "plans": "Business Plans Created",
+      "satisfaction": "Customer Satisfaction",
+      "support": "Support Available",
+      "states": "Brazilian States"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Get the latest business insights and tips delivered to your inbox.",
+      "placeholder": "Enter your email"
+    },
+    "rights": "All rights reserved.",
+    "madeIn": "Made in Brazil",
+    "cta": "Get Started Now"
+  },
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "description": "Sign in with your phone number to access your AI business consultant",
+    "enterPhone": "Enter Your Phone Number",
+    "verifyNumber": "Verify Your Number",
+    "phoneDescription": "We'll send a verification code via WhatsApp",
+    "codeDescription": "Enter the code sent to {{phoneNumber}}",
+    "phoneNumber": "Phone Number",
+    "phonePlaceholder": "+1 (555) 123-4567",
+    "sendCode": "Send Verification Code",
+    "sending": "Sending...",
+    "verificationCode": "Verification Code",
+    "codePlaceholder": "123456",
+    "demoNote": "For demo purposes, enter any 4+ digit code or \"123456\"",
+    "verifying": "Verifying...",
+    "verifySignIn": "Verify & Sign In",
+    "changePhone": "Change Phone Number",
+    "securityNote": "Your phone number is secure and only used for verification",
+    "backToHome": "Back to Home",
+    "codeSent": "Verification code sent!",
+    "codeSentDescription": "We've sent a WhatsApp message to {{phoneNumber}} with your verification code.",
+    "welcome": "Welcome!",
+    "loginSuccess": "You've been successfully logged in.",
+    "invalidCode": "Invalid code",
+    "invalidCodeDescription": "Please check your code and try again.",
+    "tagline": "AI-Powered Business Consulting",
+    "welcomeTitle": "Welcome to Your Business Success",
+    "welcomeDescription": "Join thousands of entrepreneurs who have transformed their ideas into successful businesses with our AI-powered platform.",
+    "benefits": {
+      "instant": "Instant Access",
+      "instantDesc": "Get started immediately with your business plan",
+      "community": "Expert Community",
+      "communityDesc": "Join thousands of successful entrepreneurs",
+      "growth": "Proven Results",
+      "growthDesc": "96% of users see business growth within 30 days",
+      "support": "24/7 Support",
+      "supportDesc": "Get help anytime via WhatsApp"
+    },
+    "trust": {
+      "security": "Bank-Level Security",
+      "guarantee": "7-Day Guarantee"
+    }
+  },
+  "checkout": {
+    "title": "Choose Your Business Growth Plan",
+    "description": "Start with our free plan or unlock the full power of AI business consulting via WhatsApp",
+    "mostPopular": "Most Popular",
+    "free": {
+      "name": "Free Plan",
+      "price": "$0",
+      "description": "Perfect for exploring business ideas",
+      "features": [
+        "Basic business plan template",
+        "Email support only",
+        "No WhatsApp access"
+      ],
+      "limitations": ["No WhatsApp AI consultant"],
+      "buttonText": "Get Started Free"
+    },
+    "pro": {
+      "name": "Pro Plan",
+      "price": "R$100",
+      "period": "/month",
+      "description": "Full access to AI business consultant",
+      "features": [
+        "Complete business plan builder",
+        "Unlimited AI consultant via WhatsApp",
+        "Market analysis & research",
+        "Financial planning tools",
+        "Marketing strategy guidance",
+        "Priority support",
+        "Progress tracking dashboard"
+      ],
+      "buttonText": "Start Pro Plan"
+    },
+    "showcase": {
+      "title": "What You Get with Pro Plan",
+      "whatsapp": {
+        "title": "WhatsApp AI Consultant",
+        "description": "24/7 access to your personal AI business consultant via WhatsApp"
+      },
+      "analytics": {
+        "title": "Business Analytics",
+        "description": "Comprehensive market analysis and financial planning tools"
+      },
+      "growth": {
+        "title": "Growth Strategy",
+        "description": "Personalized marketing and scaling strategies for your business"
+      }
+    },
+    "backToHome": "← Back to Home",
+    "phoneNumber": "Phone Number"
+  },
+  "success": {
+    "title": "Welcome to the Pro Plan! 🎉",
+    "description": "Your payment was successful. You now have full access to your AI business consultant via WhatsApp.",
+    "whatsNext": "What's Next?",
+    "steps": [
+      "Start chatting with your AI consultant on WhatsApp",
+      "Complete your business plan step by step",
+      "Get ongoing support as you grow your business"
+    ],
+    "startWhatsApp": "Start WhatsApp Chat",
+    "goToDashboard": "Go to Dashboard",
+    "needHelp": "Need help getting started?",
+    "contactUs": "Contact us at support@bizplan-coach.com"
+  },
+  "dashboard": {
+    "welcomeBack": "Welcome back, {{name}}! 👋",
+    "plan": "{{plan}} Plan",
+    "openWhatsApp": "Open WhatsApp Chat",
+    "businessPlan": {
+      "title": "Your Business Plan Progress",
+      "description": "Complete your business plan step by step with AI guidance",
+      "overallProgress": "Overall Progress",
+      "steps": {
+        "idea": "Business Idea",
+        "market": "Market Research",
+        "finance": "Financial Planning",
+        "marketing": "Marketing Strategy",
+        "hr": "Human Resources",
+        "legal": "Legal Structure"
+      },
+      "nextStep": "Next Step",
+      "continueWork": "Continue working on your {{step}} to move forward with your business plan.",
+      "getHelp": "Get Help",
+      "completed": "Completed",
+      "inProgress": "In progress - continue on WhatsApp"
+    },
+    "recentMessages": {
+      "title": "Recent WhatsApp Messages",
+      "description": "Latest conversation with your AI consultant",
+      "viewAll": "View Full Conversation",
+      "continueChat": "Hi! I'd like to continue working on my business plan."
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "newPlan": "Start New Business Plan",
+      "exportPlan": "Export Current Plan",
+      "scheduleCall": "Schedule Consultation Call"
+    }
+  },
+  "notFound": {
+    "title": "404",
+    "description": "Oops! Page not found",
+    "returnHome": "Return to Home"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm"
+  },
+  "landing": {
+    "hero": {
+      "badge": "AI-Powered Business Consulting",
+      "title": "Your personalized business plan + 24h business consultant with AI",
+      "description": "Create, revise and evolve your plan with specialized support in marketing, finance, accounting, tax and labor law — all on WhatsApp, when you need it.",
+      "ctaPrimary": "Start Now",
+      "ctaSecondary": "See How It Works",
+      "microcopy": "Takes less than 2 minutes.",
+      "valuePills": {
+        "customized": "Customized plan (no rigid templates)",
+        "consulting": "24/7 consulting on WhatsApp",
+        "history": "Preserved history (real continuity)",
+        "revisions": "Unlimited revisions during subscription"
+      },
+      "disclaimer": "Bizplan I.A provides educational guidance. It does not replace formal legal/accounting consulting."
+    },
+    "comoFunciona": {
+      "title": "Three simple steps to get your idea off the ground",
+      "steps": {
+        "step1": {
+          "title": "Tell us about your business",
+          "subtitle": "Bizplan I.A asks the right questions.",
+          "description": "Explain your idea, objective, audience, available investment and other essential points. Everything via WhatsApp, in simple language.",
+          "benefit": "Benefit: we already start with a clear vision to create a personalized plan."
+        },
+        "step2": {
+          "title": "Receive your customized business plan",
+          "subtitle": "No generic templates.",
+          "description": "You receive a structured document with market analysis, financial projections, marketing strategies and more. You can request unlimited adjustments.",
+          "benefit": "Benefit: plan ready to present to partners, investors, secure funding or use as a strategic guide."
+        },
+        "step3": {
+          "title": "Count on 24/7 consulting",
+          "subtitle": "Your consultant always available.",
+          "description": "After delivering the plan, you maintain continuous access to Bizplan I.A to ask questions, review strategies, receive insights and adapt the business as it evolves.",
+          "benefit": "Benefit: professional follow-up that grows with you and accompanies you throughout your entrepreneurial journey."
+        }
+      },
+      "cta": "Start Now",
+      "microcopy": "Takes less than 2 minutes.",
+      "extraMicrocopy": "No bureaucracy, no boring forms. Everything via WhatsApp, at your own pace."
+    },
+    "porQue": {
+      "title": "Much more than a business plan. Complete consulting, 24 hours a day.",
+      "benefits": {
+        "customized": "100% customized plan — No ready-made templates: each plan is created based on your segment, location, audience and resources.",
+        "aiConsulting": "24/7 AI business consulting — Expert in marketing, finance, accounting and business law available anytime.",
+        "whatsapp": "WhatsApp interaction — Simple, practical and no need to download additional apps.",
+        "unlimited": "Unlimited adjustments — You can review and refine your plan as many times as needed.",
+        "strategic": "Complete strategic vision — Includes market analysis, financial projection, sales and marketing strategies.",
+        "growth": "Continuous growth — Active consulting to keep up with market and business changes."
+      },
+      "cta": {
+        "title": "Ready to transform your idea into a successful business?",
+        "subtitle": "Start now and have your personal business consultant in the palm of your hand.",
+        "button": "Start Now"
+      }
+    },
+    "depoimentos": {
+      "title": "Trust to invest in your dream.",
+      "testimonials": [
+        {
+          "text": "I never imagined I would have such a complete and personalized business plan in such a short time. Bizplan I.A was decisive for me to start my restaurant.",
+          "author": "João S., Belo Horizonte"
+        },
+        {
+          "text": "Having a consultant available 24 hours changed my way of making business decisions.",
+          "author": "Carla M., São Paulo"
+        },
+        {
+          "text": "The step-by-step guidance and real-time support helped me launch my online store faster than I ever imagined. The AI insights on market trends were revolutionary.",
+          "author": "Mariana O., Florianópolis"
+        }
+      ],
+      "stats": {
+        "plans": "+2000 business plans created",
+        "support": "24/7 Support",
+        "response": "Responses in seconds on WhatsApp",
+        "cost": "Cost up to 90% lower than traditional consulting"
+      },
+      "trustSeals": {
+        "dataProtection": "Data Protection (LGPD compliant)",
+        "securePayment": "Secure Payment (Stripe/PayPal/Mercado Pago)",
+        "satisfaction": "Satisfaction Guaranteed"
+      },
+      "cta": {
+        "title": "Start today with complete security.",
+        "subtitle": "Your business deserves real planning."
+      }
+    },
+    "demo": {
+      "title": "See how easy it is to have your professional business plan and a consultant available 24h.",
+      "timeline": {
+        "step1": {
+          "title": "Intelligent Questionnaire",
+          "description": "You answer a practical and objective questionnaire... (chatbot screenshot)."
+        },
+        "step2": {
+          "title": "Personalized Business Plan",
+          "description": "In a few minutes, our AI prepares a plan... (preview)."
+        },
+        "step3": {
+          "title": "24h Continuous Consulting",
+          "description": "Whenever you have questions, just call on WhatsApp... (simulation)."
+        }
+      },
+      "video": {
+        "title": "Bizplan I.A Demonstration",
+        "description": "See how it works in less than 1 minute"
+      },
+      "cta": {
+        "button": "I want my plan now",
+        "description": "In less than 10 minutes you'll already be on the right track to open your business safely."
+      }
+    },
+    "precos": {
+      "title": "All the support your business needs, for the price of a weekly lunch.",
+      "comparison": {
+        "traditional": "Traditional business consulting",
+        "bizplan": "Bizplan I.A"
+      },
+      "plans": {
+        "monthly": {
+          "name": "Monthly",
+          "price": "$100",
+          "period": "/month",
+          "description": "No contract, cancel whenever you want."
+        },
+        "yearly": {
+          "name": "Yearly",
+          "price": "$899",
+          "period": "one-time",
+          "description": "Save $301 (equivalent to 3 months free).",
+          "popular": "Most economical"
+        }
+      },
+      "note": "Note: Recurring payment (subscription) that doesn't use your card limit.",
+      "trustSeals": {
+        "guarantee": "7-day guarantee",
+        "noCommitment": "No commitment",
+        "securePayment": "Secure payment"
+      },
+      "valueReinforcement": "You'll have an intelligent specialized consultant and a professional business plan always at hand, ready to answer your questions, update your planning and indicate the next steps for your growth.",
+      "cta": {
+        "button": "Start Now",
+        "subtitle": "Plans starting at $100/month."
+      }
+    },
+    "depoimentos2": {
+      "title": "Thousands of right decisions start with a good plan.",
+      "subtitle": "See how Bizplan I.A is helping entrepreneurs transform ideas into profitable businesses.",
+      "testimonials": [
+        {
+          "text": "I always wanted to open my food delivery, but I was afraid of making mistakes. Bizplan I.A showed me a clear and realistic plan, and today I'm already selling every day.",
+          "author": "Fernanda S., Salvador – BA"
+        },
+        {
+          "text": "I'm a mechanic and wanted to set up my own workshop. With Bizplan I.A, I understood all the costs and how to attract customers. The plan was ready in minutes!",
+          "author": "João L., Belo Horizonte – MG"
+        },
+        {
+          "text": "The 24-hour consulting is incredible. Any question that arises, I send on WhatsApp and immediately receive practical guidance. It's like having an experienced partner guiding me.",
+          "author": "Ricardo M., Curitiba – PR"
+        }
+      ],
+      "authority": {
+        "satisfaction": "Satisfaction guaranteed",
+        "dataProtected": "Data protected",
+        "securePayment": "Secure payment"
+      },
+      "stats": {
+        "plans": "+2000 plans generated",
+        "states": "Users in +15 Brazilian states",
+        "satisfaction": "96% satisfaction (internal survey)"
+      },
+      "cta": {
+        "button": "I want my plan now",
+        "subtitle": "Start for $100/month. Cancel whenever you want."
+      }
+    },
+    "garantia": {
+      "title": "You take zero risk.",
+      "subtitle": "Test Bizplan I.A for 7 days. If you don't think it's worth the investment, we'll refund your money. No questions, no bureaucracy.",
+      "description": "At Bizplan I.A, we believe that trust is built with results. That's why you have 7 days to try without commitment:",
+      "features": [
+        "Use the 24-hour business consultant.",
+        "Generate your personalized business plan.",
+        "Ask questions about marketing, finance, tax and much more."
+      ],
+      "refund": "If you don't think it's worth what you paid, just ask for a refund. You lose nothing.",
+      "visualElements": {
+        "guarantee": "Satisfaction Guarantee or Your Money Back",
+        "cancellation": "Immediate cancellation",
+        "payment": "100% secure payment"
+      },
+      "cta": {
+        "button": "I want to test now without risk"
+      }
+    },
+    "fechamento": {
+      "title": "Your business deserves to start the right way.",
+      "subtitle": "Don't start blindly. Have a solid plan and a business consultant always available to guide your decisions.",
+      "persuasive": "Every great business started with a good plan. Bizplan I.A will put a specialized consultant 24h a day on your phone and deliver a personalized business plan for your project — no hassle, no traditional consulting cost, with a price that fits your budget.",
+      "highlight": "You already know what you need to do.",
+      "decision": "The next decision is yours: continue trying alone or count on an expert to accelerate success.",
+      "cta": {
+        "button": "Start Now",
+        "subtitle": "\"Subscribe today and start building your business's future.\""
+      }
+    }
+  }
+} 

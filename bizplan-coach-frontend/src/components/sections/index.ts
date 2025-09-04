@@ -1,0 +1,9 @@
+export { HeroSection } from './HeroSection';
+export { ComoFuncionaSection } from './ComoFuncionaSection';
+export { PorQueSection } from './PorQueSection';
+export { DepoimentosSection } from './DepoimentosSection';
+export { DemoSection } from './DemoSection';
+export { PrecosSection } from './PrecosSection';
+export { Depoimentos2Section } from './Depoimentos2Section';
+export { GarantiaSection } from './GarantiaSection';
+export { FechamentoSection } from './FechamentoSection'; 
